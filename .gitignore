@@ -1,0 +1,25 @@
+# Credentials & Secrets
+.env
+*.key
+*.pfx
+
+# Unredacted / original exports
+*_unedited.json
+*.msapp.bak
+
+# Internal tools & scripts
+scrub_*.py
+
+# Personal/prep files
+loom_script_outline.*
+
+# Format duplicates
+*.docx
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code local settings
+.claude/
